@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="FUSSBALL 1 HDR(FHD)" tvg-id="" tvg-logo="" group-title="Sports", FUSSBALL 1 HDR(FHD)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"iUVhrOHQqWlXBvx98ysEdw","kid":"Q5uqqrwFlM6Z1+R3zUJlzA"},{"kty":"oct","k":"zBX3gHJ7wwYsCkZUC2hPeQ","kid":"k0WvJ4m5Wxq1UKdWw8bGbA"},{"kty":"oct","k":"4DtKurSXXcohhlOEtQPDXA","kid":"7lF/0/xZVv2sR8wCkFSJ2w"},{"kty":"oct","k":"r+VzZ9BW8MAFnsK6aoEkYQ","kid":"xmeiNmJNXfqr0Drma7X8Pw"}]}
+https://no-batpari.opensourceflix.workers.dev/asdfg.mpd
